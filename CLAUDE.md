@@ -44,7 +44,7 @@ Implements `DiagnosticAnalyzer`. Reports `ASSET002` (warning) when string litera
 
 ### Key Design Constraints
 - Generator targets **netstandard2.0** (Roslyn requirement for source generators)
-- Tests target **net9.0**
+- Tests target **net11.0**; the `CustomClassNameApp` fixture stays on net10.0 to cover apps on the older framework
 - NuGet package ships as analyzer: DLLs go into `analyzers/dotnet/cs` in the package
 - Default build properties are set in `build/Pharmica.AssetGen.props`
 - Central package versioning via `Directory.Packages.props`

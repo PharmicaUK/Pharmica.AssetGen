@@ -44,7 +44,7 @@ This project and everyone participating in it is governed by our [Code of Conduc
 
 ### Prerequisites
 
-- .NET SDK 9.0 or later
+- .NET SDK 11.0 (the exact version is in `global.json`)
 - Git
 - A code editor (Visual Studio 2022, Rider, or VS Code recommended)
 
@@ -193,7 +193,7 @@ We follow [Conventional Commits](https://www.conventionalcommits.org/) specifica
 ```
 feat: add support for custom file extensions
 fix(analyzer): resolve false positive in nested directories
-docs: update README with .NET 9 requirements
+docs: update README with .NET 11 requirements
 test: add tests for edge cases in path normalization
 ```
 

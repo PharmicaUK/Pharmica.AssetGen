@@ -5,7 +5,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
-    <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.12.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.13.0" />
     <!-- The Roslyn version the generator compiles against is the oldest compiler it runs on:
          5.0.0 works from .NET SDK 10.0.100. Raising it drops every consumer on an older SDK,
          so only change it deliberately (Renovate leaves it alone). -->
@@ -13,6 +13,6 @@
     <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="11.0.101" />
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
     <PackageVersion Include="Microsoft.Testing.Extensions.TrxReport" Version="2.5.1" />
-    <PackageVersion Include="TUnit" Version="1.90.6" />
+    <PackageVersion Include="TUnit" Version="1.95.7" />
   </ItemGroup>
 </Project>
